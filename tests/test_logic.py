@@ -28,6 +28,7 @@ def test_division_by_zero() -> None:
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("2 + 10 / 0")
 
+
 @pytest.mark.parametrize(
     "bad_expr",
     ["", "   ", "2 +", "abc", "__import__('os')"],
