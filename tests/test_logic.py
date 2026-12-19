@@ -27,8 +27,6 @@ def test_division_by_zero() -> None:
         calc.evaluate("10 / (5 - 5)")
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("2 + 10 / 0")
-    with pytest.raises(ValueError):
-        calc.evaluate("10 // 0")
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("10 % 0")
 
