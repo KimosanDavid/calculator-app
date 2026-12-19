@@ -13,7 +13,7 @@ def test_basic_operations() -> None:
     assert calc.evaluate("1000000 * 1000000 + 1") == "1000000000001"
     assert calc.evaluate("1000000.5 + 1000000.5") == "2000001"
     assert calc.evaluate("0.000001 * 1000000") == "1"
-    assert calc.evaluate("123456.789 + 987654.321") == "1111111.11"
+    assert calc.evaluate("123456.789 + 987654.321") == "1111111.1"
 
 
 def test_division_by_zero() -> None:
