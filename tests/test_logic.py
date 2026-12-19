@@ -9,6 +9,11 @@ def test_basic_operations() -> None:
     assert calc.evaluate("(2 + 3) * 4") == "20"
     assert calc.evaluate("5 / 2") == "2.5"
     assert calc.evaluate("-5 + 10") == "5"
+    assert calc.evaluate("(1000000 + 1000000) * 2") == "4000000"
+    assert calc.evaluate("1000000 * 1000000 + 1") == "1000000000001"
+    assert calc.evaluate("1000000.5 + 1000000.5") == "2000001"
+    assert calc.evaluate("0.000001 * 1000000") == "1"
+    assert calc.evaluate("123456.789 + 987654.321") == "1111111.11"
 
 
 def test_division_by_zero() -> None:
