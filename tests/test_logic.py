@@ -13,30 +13,20 @@ def test_basic_operations() -> None:
 
 def test_division_by_zero() -> None:
     calc = Calculator()
-
-    # Базовое деление на целое и дробное (float) значение
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("10 / 0")
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("10 / 0.0")
-
-    # Ноль на ноль и отрицательные числа
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("0 / 0")
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("-10 / 0")
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("10 / -0.0")
-
-    # Деление на выражение, результат которого равен нулю (если поддерживаются скобки)
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("10 / (5 - 5)")
-
-    # Деление на ноль внутри составного выражения
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("2 + 10 / 0")
-
-    # Целочисленное деление и остаток от деления (удалите, если калькулятор их не поддерживает)
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("10 // 0")
     with pytest.raises(ZeroDivisionError):
