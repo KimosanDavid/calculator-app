@@ -1,0 +1,7 @@
+Package: my-calculator
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Student Team <team@example.com>
+Description: Simple GUI Calculator on Python Tkinter
