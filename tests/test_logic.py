@@ -20,6 +20,18 @@ def test_division_by_zero() -> None:
     calc = Calculator()
     with pytest.raises(ZeroDivisionError):
         calc.evaluate("10 / 0")
+    with pytest.raises(ZeroDivisionError):
+        calc.evaluate("10 / 0.0")
+    with pytest.raises(ZeroDivisionError):
+        calc.evaluate("0 / 0")
+    with pytest.raises(ZeroDivisionError):
+        calc.evaluate("-10 / 0")
+    with pytest.raises(ZeroDivisionError):
+        calc.evaluate("10 / -0.0")
+    with pytest.raises(ZeroDivisionError):
+        calc.evaluate("10 / (5 - 5)")
+    with pytest.raises(ZeroDivisionError):
+        calc.evaluate("2 + 10 / 0")
 
 
 @pytest.mark.parametrize(
