@@ -28,7 +28,7 @@ jobs:
         run: |
           mkdir -p deb-build/DEBIAN deb-build/usr/local/bin
           cp packaging/deb/DEBIAN/control deb-build/DEBIAN/control
-          python -c "p='deb-build/DEBIAN/control'; open(p,'w').write(open(p).read().rstrip()+'\n')"
+          python -c "from pathlib import Path; p=Path('deb-build/DEBIAN/control'); text=p.read_text().strip(); p.write_text(text + '\n')"
           cp dist/my-calculator deb-build/usr/local/bin/my-calculator
           chmod 755 deb-build/DEBIAN deb-build/usr/local/bin/my-calculator
           chmod 644 deb-build/DEBIAN/control
